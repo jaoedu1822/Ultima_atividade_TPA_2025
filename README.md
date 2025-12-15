@@ -1,4 +1,4 @@
-# 🌲 Floresta da Caveira
+#  Floresta da Caveira
 
 Projeto desenvolvido como último trabalho do ano, da disciplina de **Técnicas de Programação e Algoritmos (TPA)**.
 
@@ -6,7 +6,7 @@ O projeto consiste em um **jogo de texto interativo em Python**, onde o jogador 
 
 ---
 
-## 🎯 Objetivo do Projeto
+##  Objetivo do Projeto
 
 Aplicar, na prática, os conceitos aprendidos em TPA, como:
 - Lógica de programação
@@ -17,7 +17,7 @@ Aplicar, na prática, os conceitos aprendidos em TPA, como:
 
 ---
 
-## 🕹️ Como funciona o jogo
+##  Como funciona o jogo
 
 - O jogador faz escolhas digitando números no terminal.
 - Cada decisão pode levar a caminhos diferentes da história.
@@ -29,7 +29,7 @@ Aplicar, na prática, os conceitos aprendidos em TPA, como:
 
 ---
 
-## 🕹️ Integrantes do projeto
+##  Integrantes do projeto
 
 -João Eduardo de Souza dos Santos
 -Leonardo Tavares Costa
